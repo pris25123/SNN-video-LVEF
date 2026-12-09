@@ -3,7 +3,7 @@
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-3100/)
 [![PyTorch 2.5](https://img.shields.io/badge/PyTorch-2.5%2Bcu124-EE4C2C.svg)](https://pytorch.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-EchoNet--Dynamic-orange.svg)](https://echonet.github.io/dynamic/)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model%20Checkpoint-yellow)](https://huggingface.co/<reallysadface>/<SNNforLVEF>)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model%20Checkpoint-yellow)](https://huggingface.co/reallysadface/SNNforLVEF)
 
 This repository implements a **Convolutional-to-Spiking Neural Network (CNN-to-SNN) conversion and fine-tuning pipeline** for continuous Left Ventricular Ejection Fraction (LVEF) estimation from echocardiogram videos using the **EchoNet-Dynamic** dataset.
 
@@ -116,7 +116,7 @@ python -m echonet.utils.eval_cnn \
 ### 3. Downloading Pretrained Checkpoints
 
 The fine-tuned SNN checkpoint (`snn_checkpoint_epoch_24.pt`) is hosted on Hugging Face:
-- **Model Hub:** [https://huggingface.co/<yreallysadface>/<SNNforLVEF>](https://huggingface.co/<reallysadface>/<SNNforLVEF>)
+- **Model Hub:** [https://huggingface.co/yreallysadface/SNNforLVEF](https://huggingface.co/reallysadface/SNNforLVEF)
 
 Download via the `hf` CLI:
 
